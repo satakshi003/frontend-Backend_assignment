@@ -71,5 +71,4 @@ Dashboard is protected via backend verification
 Role-based access handled securely on backend
 
 Backend API available at:
-
-<YOUR_BACKEND_REPO_LINK>
+https://github.com/satakshi003/Backend_Assignment
